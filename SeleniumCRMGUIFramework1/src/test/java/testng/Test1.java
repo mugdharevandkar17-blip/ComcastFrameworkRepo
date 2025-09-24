@@ -9,5 +9,9 @@ public class Test1 {
 	{
 		System.out.println("Execute test1");
 	}	
+	public void test2()
+	{
+		System.out.println("Execute test1");
+	}	
 
 }
